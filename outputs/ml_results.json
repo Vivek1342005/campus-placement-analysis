@@ -1,0 +1,510 @@
+{
+  "placement_models": {
+    "train_size": 4000,
+    "test_size": 1000,
+    "models": [
+      {
+        "model": "Logistic Regression",
+        "test_accuracy": 0.888,
+        "cv_5fold_accuracy": 0.892,
+        "precision": 0.9147,
+        "recall": 0.9593,
+        "f1_score": 0.9365,
+        "roc_auc": 0.9122,
+        "confusion_matrix": [
+          [
+            62,
+            77
+          ],
+          [
+            35,
+            826
+          ]
+        ]
+      },
+      {
+        "model": "Decision Tree (max_depth=5)",
+        "test_accuracy": 0.886,
+        "cv_5fold_accuracy": 0.8802,
+        "precision": 0.91,
+        "recall": 0.9628,
+        "f1_score": 0.9357,
+        "roc_auc": 0.8807,
+        "confusion_matrix": [
+          [
+            57,
+            82
+          ],
+          [
+            32,
+            829
+          ]
+        ]
+      },
+      {
+        "model": "Random Forest",
+        "test_accuracy": 0.897,
+        "cv_5fold_accuracy": 0.8886,
+        "precision": 0.9138,
+        "recall": 0.9721,
+        "f1_score": 0.942,
+        "roc_auc": 0.9032,
+        "confusion_matrix": [
+          [
+            60,
+            79
+          ],
+          [
+            24,
+            837
+          ]
+        ]
+      }
+    ],
+    "best_model": "Random Forest",
+    "logistic_coefficients": [
+      {
+        "feature": "backlogs",
+        "coef": -1.038
+      },
+      {
+        "feature": "branch_CE",
+        "coef": -0.7209
+      },
+      {
+        "feature": "coding_skill_rating",
+        "coef": 0.6664
+      },
+      {
+        "feature": "internships_completed",
+        "coef": 0.569
+      },
+      {
+        "feature": "cgpa",
+        "coef": 0.5433
+      },
+      {
+        "feature": "branch_CSE",
+        "coef": 0.485
+      },
+      {
+        "feature": "branch_IT",
+        "coef": 0.4126
+      },
+      {
+        "feature": "communication_skill_rating",
+        "coef": 0.4073
+      },
+      {
+        "feature": "branch_ME",
+        "coef": -0.3274
+      },
+      {
+        "feature": "projects_completed",
+        "coef": 0.2941
+      },
+      {
+        "feature": "branch_ECE",
+        "coef": 0.1833
+      },
+      {
+        "feature": "tenth_percentage",
+        "coef": -0.1734
+      },
+      {
+        "feature": "aptitude_skill_rating",
+        "coef": 0.0726
+      },
+      {
+        "feature": "twelfth_percentage",
+        "coef": -0.049
+      },
+      {
+        "feature": "hackathons_participated",
+        "coef": 0.0461
+      },
+      {
+        "feature": "certifications_count",
+        "coef": 0.0246
+      }
+    ],
+    "rf_feature_importances": [
+      {
+        "feature": "backlogs",
+        "importance": 0.1996
+      },
+      {
+        "feature": "cgpa",
+        "importance": 0.1268
+      },
+      {
+        "feature": "twelfth_percentage",
+        "importance": 0.1048
+      },
+      {
+        "feature": "tenth_percentage",
+        "importance": 0.1044
+      },
+      {
+        "feature": "coding_skill_rating",
+        "importance": 0.0944
+      },
+      {
+        "feature": "projects_completed",
+        "importance": 0.0834
+      },
+      {
+        "feature": "hackathons_participated",
+        "importance": 0.0542
+      },
+      {
+        "feature": "internships_completed",
+        "importance": 0.054
+      },
+      {
+        "feature": "communication_skill_rating",
+        "importance": 0.0495
+      },
+      {
+        "feature": "certifications_count",
+        "importance": 0.0436
+      },
+      {
+        "feature": "aptitude_skill_rating",
+        "importance": 0.0278
+      },
+      {
+        "feature": "branch_CE",
+        "importance": 0.0167
+      },
+      {
+        "feature": "branch_ME",
+        "importance": 0.0131
+      },
+      {
+        "feature": "branch_ECE",
+        "importance": 0.0106
+      },
+      {
+        "feature": "branch_CSE",
+        "importance": 0.0091
+      },
+      {
+        "feature": "branch_IT",
+        "importance": 0.0081
+      }
+    ],
+    "browser_logistic_params": {
+      "numeric_features": [
+        "cgpa",
+        "internships_completed",
+        "coding_skill_rating",
+        "communication_skill_rating",
+        "aptitude_skill_rating",
+        "projects_completed",
+        "hackathons_participated",
+        "certifications_count",
+        "backlogs",
+        "tenth_percentage",
+        "twelfth_percentage"
+      ],
+      "numeric_means": [
+        8.28314,
+        2.137,
+        3.73525,
+        3.02625,
+        4.118,
+        5.54475,
+        3.6985,
+        2.84175,
+        0.343,
+        74.552525,
+        74.54275
+      ],
+      "numeric_scales": [
+        0.999273,
+        1.143123,
+        1.276189,
+        1.410518,
+        0.713846,
+        2.064097,
+        1.605646,
+        1.784855,
+        0.610206,
+        10.215189,
+        10.179046
+      ],
+      "branches": [
+        "CE",
+        "CSE",
+        "ECE",
+        "IT",
+        "ME"
+      ],
+      "intercept": 2.77506,
+      "weights": [
+        0.54328,
+        0.56901,
+        0.666369,
+        0.407252,
+        0.072564,
+        0.294146,
+        0.04611,
+        0.024579,
+        -1.038036,
+        -0.173415,
+        -0.048992,
+        -0.720933,
+        0.485013,
+        0.183323,
+        0.412645,
+        -0.327405
+      ]
+    }
+  },
+  "salary_models": {
+    "placed_train_size": 3442,
+    "placed_test_size": 861,
+    "models": [
+      {
+        "model": "Linear Regression",
+        "r2_score": 0.7719,
+        "rmse_lpa": 1.4062,
+        "mae_lpa": 1.1298
+      },
+      {
+        "model": "Random Forest Regressor",
+        "r2_score": 0.7479,
+        "rmse_lpa": 1.4784,
+        "mae_lpa": 1.1782
+      }
+    ],
+    "linear_coefficients": [
+      {
+        "feature": "cgpa",
+        "coef_lpa": 1.2928
+      },
+      {
+        "feature": "internships_completed",
+        "coef_lpa": 1.0383
+      },
+      {
+        "feature": "branch_ME",
+        "coef_lpa": -0.9411
+      },
+      {
+        "feature": "branch_IT",
+        "coef_lpa": 0.9224
+      },
+      {
+        "feature": "branch_CSE",
+        "coef_lpa": 0.883
+      },
+      {
+        "feature": "branch_CE",
+        "coef_lpa": -0.8569
+      },
+      {
+        "feature": "hackathons_participated",
+        "coef_lpa": 0.6938
+      },
+      {
+        "feature": "coding_skill_rating",
+        "coef_lpa": 0.401
+      },
+      {
+        "feature": "communication_skill_rating",
+        "coef_lpa": 0.3667
+      },
+      {
+        "feature": "projects_completed",
+        "coef_lpa": 0.1852
+      },
+      {
+        "feature": "aptitude_skill_rating",
+        "coef_lpa": 0.0992
+      },
+      {
+        "feature": "twelfth_percentage",
+        "coef_lpa": -0.0379
+      },
+      {
+        "feature": "certifications_count",
+        "coef_lpa": -0.0103
+      },
+      {
+        "feature": "backlogs",
+        "coef_lpa": -0.0092
+      },
+      {
+        "feature": "branch_ECE",
+        "coef_lpa": -0.0074
+      },
+      {
+        "feature": "tenth_percentage",
+        "coef_lpa": 0.0074
+      }
+    ],
+    "browser_linear_params": {
+      "numeric_features": [
+        "cgpa",
+        "internships_completed",
+        "coding_skill_rating",
+        "communication_skill_rating",
+        "aptitude_skill_rating",
+        "projects_completed",
+        "hackathons_participated",
+        "certifications_count",
+        "backlogs",
+        "tenth_percentage",
+        "twelfth_percentage"
+      ],
+      "numeric_means": [
+        8.400886,
+        2.241429,
+        3.894538,
+        3.064497,
+        4.182452,
+        5.784428,
+        3.887275,
+        2.930564,
+        0.239105,
+        75.559064,
+        75.578123
+      ],
+      "numeric_scales": [
+        0.969678,
+        1.116977,
+        1.181977,
+        1.419717,
+        0.693084,
+        1.916172,
+        1.531982,
+        1.788692,
+        0.491123,
+        10.121061,
+        9.989272
+      ],
+      "branches": [
+        "CE",
+        "CSE",
+        "ECE",
+        "IT",
+        "ME"
+      ],
+      "intercept": 15.854438,
+      "weights": [
+        1.292818,
+        1.038321,
+        0.401037,
+        0.36674,
+        0.099186,
+        0.185228,
+        0.69382,
+        -0.010307,
+        -0.009156,
+        0.007361,
+        -0.037905,
+        -0.85689,
+        0.882978,
+        -0.007398,
+        0.922412,
+        -0.941101
+      ]
+    }
+  },
+  "correlations": {
+    "placement_correlations": [
+      {
+        "feature": "backlogs",
+        "corr": -0.4153
+      },
+      {
+        "feature": "coding_skill_rating",
+        "corr": 0.3432
+      },
+      {
+        "feature": "projects_completed",
+        "corr": 0.3228
+      },
+      {
+        "feature": "cgpa",
+        "corr": 0.3156
+      },
+      {
+        "feature": "hackathons_participated",
+        "corr": 0.2758
+      },
+      {
+        "feature": "tenth_percentage",
+        "corr": 0.2697
+      },
+      {
+        "feature": "twelfth_percentage",
+        "corr": 0.2685
+      },
+      {
+        "feature": "internships_completed",
+        "corr": 0.2542
+      },
+      {
+        "feature": "aptitude_skill_rating",
+        "corr": 0.2138
+      },
+      {
+        "feature": "certifications_count",
+        "corr": 0.1257
+      },
+      {
+        "feature": "communication_skill_rating",
+        "corr": 0.0747
+      }
+    ],
+    "salary_correlations": [
+      {
+        "feature": "cgpa",
+        "corr": 0.6767
+      },
+      {
+        "feature": "internships_completed",
+        "corr": 0.5979
+      },
+      {
+        "feature": "tenth_percentage",
+        "corr": 0.5966
+      },
+      {
+        "feature": "twelfth_percentage",
+        "corr": 0.5741
+      },
+      {
+        "feature": "coding_skill_rating",
+        "corr": 0.4956
+      },
+      {
+        "feature": "hackathons_participated",
+        "corr": 0.4852
+      },
+      {
+        "feature": "aptitude_skill_rating",
+        "corr": 0.455
+      },
+      {
+        "feature": "projects_completed",
+        "corr": 0.4334
+      },
+      {
+        "feature": "certifications_count",
+        "corr": 0.1644
+      },
+      {
+        "feature": "backlogs",
+        "corr": -0.1155
+      },
+      {
+        "feature": "communication_skill_rating",
+        "corr": 0.0934
+      }
+    ]
+  }
+}

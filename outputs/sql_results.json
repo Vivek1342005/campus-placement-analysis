@@ -1,0 +1,452 @@
+{
+  "overall_summary": [
+    {
+      "total_students": 5000,
+      "placed_students": 4303,
+      "unplaced_students": 697,
+      "placement_rate_pct": 86.06,
+      "avg_placed_salary_lpa": 16.15,
+      "min_placed_salary_lpa": 5.18,
+      "max_placed_salary_lpa": 20.0,
+      "avg_cgpa": 8.28
+    }
+  ],
+  "by_branch": [
+    {
+      "branch": "CSE",
+      "total_students": 1522,
+      "placed_count": 1380,
+      "placement_rate_pct": 90.67,
+      "avg_cgpa": 8.3,
+      "avg_placed_salary_lpa": 16.95,
+      "placement_rank": 1
+    },
+    {
+      "branch": "IT",
+      "total_students": 963,
+      "placed_count": 865,
+      "placement_rate_pct": 89.82,
+      "avg_cgpa": 8.24,
+      "avg_placed_salary_lpa": 16.92,
+      "placement_rank": 2
+    },
+    {
+      "branch": "ECE",
+      "total_students": 1336,
+      "placed_count": 1130,
+      "placement_rate_pct": 84.58,
+      "avg_cgpa": 8.3,
+      "avg_placed_salary_lpa": 15.62,
+      "placement_rank": 3
+    },
+    {
+      "branch": "ME",
+      "total_students": 725,
+      "placed_count": 582,
+      "placement_rate_pct": 80.28,
+      "avg_cgpa": 8.26,
+      "avg_placed_salary_lpa": 14.66,
+      "placement_rank": 4
+    },
+    {
+      "branch": "CE",
+      "total_students": 454,
+      "placed_count": 346,
+      "placement_rate_pct": 76.21,
+      "avg_cgpa": 8.32,
+      "avg_placed_salary_lpa": 15.24,
+      "placement_rank": 5
+    }
+  ],
+  "by_cgpa_band": [
+    {
+      "cgpa_band": "< 6.5",
+      "total_students": 224,
+      "placed_count": 131,
+      "placement_rate_pct": 58.48,
+      "avg_placed_salary_lpa": 10.97
+    },
+    {
+      "cgpa_band": "6.5 - 7.49",
+      "total_students": 876,
+      "placed_count": 627,
+      "placement_rate_pct": 71.58,
+      "avg_placed_salary_lpa": 13.37
+    },
+    {
+      "cgpa_band": "7.5 - 8.49",
+      "total_students": 1733,
+      "placed_count": 1463,
+      "placement_rate_pct": 84.42,
+      "avg_placed_salary_lpa": 15.25
+    },
+    {
+      "cgpa_band": "8.5+",
+      "total_students": 2167,
+      "placed_count": 2082,
+      "placement_rate_pct": 96.08,
+      "avg_placed_salary_lpa": 17.94
+    }
+  ],
+  "by_internships": [
+    {
+      "internships": 0,
+      "total_students": 428,
+      "placed_count": 275,
+      "placement_rate_pct": 64.25,
+      "avg_placed_salary_lpa": 12.25
+    },
+    {
+      "internships": 1,
+      "total_students": 1055,
+      "placed_count": 831,
+      "placement_rate_pct": 78.77,
+      "avg_placed_salary_lpa": 14.14
+    },
+    {
+      "internships": 2,
+      "total_students": 1586,
+      "placed_count": 1372,
+      "placement_rate_pct": 86.51,
+      "avg_placed_salary_lpa": 15.83
+    },
+    {
+      "internships": 3,
+      "total_students": 1288,
+      "placed_count": 1195,
+      "placement_rate_pct": 92.78,
+      "avg_placed_salary_lpa": 17.44
+    },
+    {
+      "internships": 4,
+      "total_students": 643,
+      "placed_count": 630,
+      "placement_rate_pct": 97.98,
+      "avg_placed_salary_lpa": 18.74
+    }
+  ],
+  "by_coding_skill": [
+    {
+      "coding_rating": 1,
+      "total_students": 278,
+      "placed_count": 131,
+      "placement_rate_pct": 47.12,
+      "avg_placed_salary_lpa": 11.43
+    },
+    {
+      "coding_rating": 2,
+      "total_students": 771,
+      "placed_count": 536,
+      "placement_rate_pct": 69.52,
+      "avg_placed_salary_lpa": 13.76
+    },
+    {
+      "coding_rating": 3,
+      "total_students": 967,
+      "placed_count": 840,
+      "placement_rate_pct": 86.87,
+      "avg_placed_salary_lpa": 15.38
+    },
+    {
+      "coding_rating": 4,
+      "total_students": 998,
+      "placed_count": 899,
+      "placement_rate_pct": 90.08,
+      "avg_placed_salary_lpa": 16.18
+    },
+    {
+      "coding_rating": 5,
+      "total_students": 1986,
+      "placed_count": 1897,
+      "placement_rate_pct": 95.52,
+      "avg_placed_salary_lpa": 17.47
+    }
+  ],
+  "by_communication_skill": [
+    {
+      "communication_rating": 1,
+      "total_students": 980,
+      "placed_count": 806,
+      "placement_rate_pct": 82.24,
+      "avg_placed_salary_lpa": 15.73
+    },
+    {
+      "communication_rating": 2,
+      "total_students": 975,
+      "placed_count": 829,
+      "placement_rate_pct": 85.03,
+      "avg_placed_salary_lpa": 15.87
+    },
+    {
+      "communication_rating": 3,
+      "total_students": 992,
+      "placed_count": 852,
+      "placement_rate_pct": 85.89,
+      "avg_placed_salary_lpa": 16.27
+    },
+    {
+      "communication_rating": 4,
+      "total_students": 1044,
+      "placed_count": 899,
+      "placement_rate_pct": 86.11,
+      "avg_placed_salary_lpa": 16.31
+    },
+    {
+      "communication_rating": 5,
+      "total_students": 1009,
+      "placed_count": 917,
+      "placement_rate_pct": 90.88,
+      "avg_placed_salary_lpa": 16.5
+    }
+  ],
+  "by_aptitude_skill": [
+    {
+      "aptitude_rating": 1,
+      "total_students": 1,
+      "placed_count": 0,
+      "placement_rate_pct": 0.0,
+      "avg_placed_salary_lpa": NaN
+    },
+    {
+      "aptitude_rating": 2,
+      "total_students": 55,
+      "placed_count": 29,
+      "placement_rate_pct": 52.73,
+      "avg_placed_salary_lpa": 10.92
+    },
+    {
+      "aptitude_rating": 3,
+      "total_students": 854,
+      "placed_count": 625,
+      "placement_rate_pct": 73.19,
+      "avg_placed_salary_lpa": 13.79
+    },
+    {
+      "aptitude_rating": 4,
+      "total_students": 2541,
+      "placed_count": 2200,
+      "placement_rate_pct": 86.58,
+      "avg_placed_salary_lpa": 15.85
+    },
+    {
+      "aptitude_rating": 5,
+      "total_students": 1549,
+      "placed_count": 1449,
+      "placement_rate_pct": 93.54,
+      "avg_placed_salary_lpa": 17.72
+    }
+  ],
+  "by_backlogs": [
+    {
+      "backlog_bucket": "0",
+      "sort_order": 0,
+      "total_students": 3603,
+      "placed_count": 3380,
+      "placement_rate_pct": 93.81,
+      "avg_placed_salary_lpa": 16.32
+    },
+    {
+      "backlog_bucket": "1",
+      "sort_order": 1,
+      "total_students": 1123,
+      "placed_count": 820,
+      "placement_rate_pct": 73.02,
+      "avg_placed_salary_lpa": 15.59
+    },
+    {
+      "backlog_bucket": "2",
+      "sort_order": 2,
+      "total_students": 232,
+      "placed_count": 92,
+      "placement_rate_pct": 39.66,
+      "avg_placed_salary_lpa": 15.06
+    },
+    {
+      "backlog_bucket": "3+",
+      "sort_order": 3,
+      "total_students": 42,
+      "placed_count": 11,
+      "placement_rate_pct": 26.19,
+      "avg_placed_salary_lpa": 13.88
+    }
+  ],
+  "by_projects": [
+    {
+      "projects": 0,
+      "total_students": 37,
+      "placed_count": 23,
+      "placement_rate_pct": 62.16,
+      "avg_placed_salary_lpa": 11.77
+    },
+    {
+      "projects": 1,
+      "total_students": 136,
+      "placed_count": 69,
+      "placement_rate_pct": 50.74,
+      "avg_placed_salary_lpa": 12.34
+    },
+    {
+      "projects": 2,
+      "total_students": 296,
+      "placed_count": 178,
+      "placement_rate_pct": 60.14,
+      "avg_placed_salary_lpa": 13.29
+    },
+    {
+      "projects": 3,
+      "total_students": 496,
+      "placed_count": 355,
+      "placement_rate_pct": 71.57,
+      "avg_placed_salary_lpa": 14.08
+    },
+    {
+      "projects": 4,
+      "total_students": 606,
+      "placed_count": 492,
+      "placement_rate_pct": 81.19,
+      "avg_placed_salary_lpa": 15.16
+    },
+    {
+      "projects": 5,
+      "total_students": 641,
+      "placed_count": 559,
+      "placement_rate_pct": 87.21,
+      "avg_placed_salary_lpa": 15.79
+    },
+    {
+      "projects": 6,
+      "total_students": 775,
+      "placed_count": 714,
+      "placement_rate_pct": 92.13,
+      "avg_placed_salary_lpa": 16.33
+    },
+    {
+      "projects": 7,
+      "total_students": 952,
+      "placed_count": 900,
+      "placement_rate_pct": 94.54,
+      "avg_placed_salary_lpa": 17.15
+    },
+    {
+      "projects": 8,
+      "total_students": 1061,
+      "placed_count": 1013,
+      "placement_rate_pct": 95.48,
+      "avg_placed_salary_lpa": 17.39
+    }
+  ],
+  "cgpa_x_internships": [
+    {
+      "cgpa_band": "< 7.0",
+      "internship_bucket": "0",
+      "total_students": 185,
+      "placement_rate_pct": 52.97,
+      "avg_placed_salary_lpa": 10.89
+    },
+    {
+      "cgpa_band": "< 7.0",
+      "internship_bucket": "1",
+      "total_students": 210,
+      "placement_rate_pct": 62.86,
+      "avg_placed_salary_lpa": 11.78
+    },
+    {
+      "cgpa_band": "< 7.0",
+      "internship_bucket": "2",
+      "total_students": 120,
+      "placement_rate_pct": 71.67,
+      "avg_placed_salary_lpa": 13.62
+    },
+    {
+      "cgpa_band": "< 7.0",
+      "internship_bucket": "3+",
+      "total_students": 33,
+      "placement_rate_pct": 75.76,
+      "avg_placed_salary_lpa": 14.75
+    },
+    {
+      "cgpa_band": "7.0 - 8.49",
+      "internship_bucket": "0",
+      "total_students": 214,
+      "placement_rate_pct": 71.03,
+      "avg_placed_salary_lpa": 12.57
+    },
+    {
+      "cgpa_band": "7.0 - 8.49",
+      "internship_bucket": "1",
+      "total_students": 620,
+      "placement_rate_pct": 78.71,
+      "avg_placed_salary_lpa": 13.87
+    },
+    {
+      "cgpa_band": "7.0 - 8.49",
+      "internship_bucket": "2",
+      "total_students": 857,
+      "placement_rate_pct": 83.31,
+      "avg_placed_salary_lpa": 15.05
+    },
+    {
+      "cgpa_band": "7.0 - 8.49",
+      "internship_bucket": "3+",
+      "total_students": 594,
+      "placement_rate_pct": 88.55,
+      "avg_placed_salary_lpa": 16.26
+    },
+    {
+      "cgpa_band": "8.5+",
+      "internship_bucket": "0",
+      "total_students": 29,
+      "placement_rate_pct": 86.21,
+      "avg_placed_salary_lpa": 15.66
+    },
+    {
+      "cgpa_band": "8.5+",
+      "internship_bucket": "1",
+      "total_students": 225,
+      "placement_rate_pct": 93.78,
+      "avg_placed_salary_lpa": 16.24
+    },
+    {
+      "cgpa_band": "8.5+",
+      "internship_bucket": "2",
+      "total_students": 609,
+      "placement_rate_pct": 93.92,
+      "avg_placed_salary_lpa": 17.14
+    },
+    {
+      "cgpa_band": "8.5+",
+      "internship_bucket": "3+",
+      "total_students": 1304,
+      "placement_rate_pct": 97.7,
+      "avg_placed_salary_lpa": 18.62
+    }
+  ],
+  "placed_vs_unplaced_means": [
+    {
+      "placement_status": "Placed",
+      "student_count": 4303,
+      "avg_cgpa": 8.41,
+      "avg_internships": 2.25,
+      "avg_coding_skill": 3.91,
+      "avg_comm_skill": 3.07,
+      "avg_aptitude_skill": 4.18,
+      "avg_projects": 5.8,
+      "avg_hackathons": 3.88,
+      "avg_backlogs": 0.24,
+      "avg_salary_lpa": 16.15
+    },
+    {
+      "placement_status": "Not Placed",
+      "student_count": 697,
+      "avg_cgpa": 7.49,
+      "avg_internships": 1.41,
+      "avg_coding_skill": 2.64,
+      "avg_comm_skill": 2.76,
+      "avg_aptitude_skill": 3.74,
+      "avg_projects": 3.88,
+      "avg_hackathons": 2.61,
+      "avg_backlogs": 0.98,
+      "avg_salary_lpa": 0.0
+    }
+  ]
+}
