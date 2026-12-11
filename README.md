@@ -16,8 +16,8 @@ End-to-end analysis of 5,000 engineering campus placement records using a normal
 ## Quick Start
 
 ```powershell
-python campus_placement_analysis\scripts\build_db.py
-python campus_placement_analysis\scripts\run_sql_analysis.py
-python campus_placement_analysis\scripts\train_ml_models.py
-streamlit run campus_placement_analysis\dashboard_app.py
+python scripts/build_db.py
+python scripts/run_sql_analysis.py
+python scripts/train_ml_models.py
+streamlit run dashboard_app.py
 ```
